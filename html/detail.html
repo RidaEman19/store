@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Detail</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background:#f8f9fa;
+}
+
+.product-box{
+  background:#fff;
+  border-radius:10px;
+  padding:25px;
+}
+
+.product-img{
+  max-height:420px;
+  object-fit:contain;
+}
+
+.price{
+  font-size:30px;
+  font-weight:700;
+  color:#0d6efd;
+}
+
+.old-price{
+  text-decoration:line-through;
+  color:#999;
+}
+
+.badge-stock{
+  background:#198754;
+}
+
+.thumb-img{
+  height:70px;
+  cursor:pointer;
+  border:1px solid #ddd;
+  padding:5px;
+  border-radius:6px;
+}
+
+.thumb-img:hover{
+  border-color:#0d6efd;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container my-5">
+
+  <div class="row g-4 product-box">
+
+    <!-- IMAGE SECTION -->
+    <div class="col-md-6 text-center">
+      <img id="productImage" src="../images/GOOGLE PIXEL 10 PRO.jpg" class="img-fluid product-img mb-3">
+
+      <div class="d-flex justify-content-center gap-2">
+        <img id="thumb1" class="thumb-img">
+      </div>
+    </div>
+
+    <!-- DETAILS -->
+    <div class="col-md-6">
+      <h2 id="productName"></h2>
+
+      <span class="badge badge-stock mb-2">In Stock</span>
+
+      <p class="price mt-3">
+        GOGGLE PIXEL 10 PRO
+      </p>
+      <p class="price mt-3">
+        
+        $4000<span id="productPrice"></span>
+      </p>
+
+      <p class="text-muted">
+        Original product with warranty. High quality performance and best market price.
+      </p>
+
+      <ul>
+        <li>Official Brand Product</li>
+        <li>1 Year Warranty</li>
+        <li>Fast Delivery</li>
+      </ul>
+
+      <div class="d-flex gap-3 mt-4">
+        <button class="btn btn-primary btn-lg"
+          onclick="addToCartFromDetail()">
+          Add To Cart
+        </button>
+
+        <button class="btn btn-outline-dark btn-lg">
+          Buy Now
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RELATED PRODUCTS -->
+  <h3 class="mt-5 mb-4 text-center">Related Products</h3>
+
+  <div class="row g-4">
+    <div class="col-sm-6 col-md-3">
+      <div class="card shadow-sm">
+        <img src="../images/IPHONE 14 PRO MAX 1.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Another Phone</h6>
+          <p class="text-primary">$1200</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+</script>
+<footer class="full-footer">
+
+    <div class="footer-wrapper">
+
+        
+        <div class="footer-left">
+
+            <h2 class="footer-title">Liberty Electronics</h2>
+
+            <div class="footer-info-box">
+                <h3>Our Offices</h3>
+
+                <p><strong>Factory</strong><br>Rafiqabad G.T. Road Gujrat, Pakistan</p>
+                <p><strong>Lahore Office</strong><br>H#291 Main Ferozepur Road, Gulberg III</p>
+                <p><strong>Karachi Office</strong><br>Tauheed Commercial, DHA Phase-5</p>
+                <p><strong>Multan Office</strong><br>Dera Adda Chowk, Multan</p>
+
+                <h3>Contact Emails</h3>
+                <p>info@liberyelectronics.com</p>
+                <p>support@libertyelectronics.com</p>
+                <p>sales@libertyelectronics.com</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="appliances.html">Appliances</a>
+                <a href="accessories.html">Accesoories</a>
+                <a href="mobile.html">Mobile</a>
+                <a href="watches.html">Watches</a>
+
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/liberty_electronics_pk?igsh=MXBtZ25mNWF1ejd0bA%3D%3D&utm_source=qr" style="display: flex; justify-content: center;" class="icon">F</a>
+                    <a href="https://www.instagram.com/liberty_electronics_pk?igsh=MXBtZ25mNWF1ejd0bA%3D%3D&utm_source=qr" style="display: flex; justify-content: center;"  class="icon">I</a>
+                    <a href="https://www.instagram.com/liberty_electronics_pk?igsh=MXBtZ25mNWF1ejd0bA%3D%3D&utm_source=qr" style="display: flex; justify-content: center;"  class="icon">Y</a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="footer-right">
+
+            <h3>Send Us Your Feedback</h3>
+
+            <textarea class="footer-comment" placeholder="Write your comment here..."></textarea>
+
+            <a href="contact.html" class="footer-contact-btn">submit </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
